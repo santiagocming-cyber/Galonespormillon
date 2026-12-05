@@ -11,7 +11,7 @@ st.set_page_config(
 )
 
 # 2. Ruta estrictamente local del pipeline serializado
-pipeline_path = "./processed_data/pipeline_completo_lr.joblib"
+pipeline_path = "pipeline_completo_lr.joblib"
 
 # Función para cargar el modelo de manera eficiente
 @st.cache_resource
